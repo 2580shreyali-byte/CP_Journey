@@ -6,21 +6,21 @@
 
 | Total Problems | Topics |
 |---|---|
-| 33 | 9 |
+| 34 | 9 |
 
 ---
 
 ## 📂 Topic-Wise Problems
 
 - [*special](#special) (1)
-- [brute force](#brute-force) (2)
+- [brute force](#brute-force) (3)
 - [greedy](#greedy) (4)
-- [implementation](#implementation) (25)
+- [implementation](#implementation) (26)
 - [math](#math) (7)
 - [number theory](#number-theory) (1)
 - [sortings](#sortings) (4)
-- [strings](#strings) (15)
-- [two pointers](#two-pointers) (4)
+- [strings](#strings) (16)
+- [two pointers](#two-pointers) (5)
 
 ---
 
@@ -36,6 +36,7 @@
 |---|---------|------------|----------|
 | 4A | [Watermelon](https://codeforces.com/contest/4/problem/A) | 800 | [Java 8](https://github.com/2580shreyali-byte/CP_Journey/blob/HEAD/4/A%20-%20Watermelon/solution.java) |
 | 236A | [Boy or Girl](https://codeforces.com/contest/236/problem/A) | 800 | [Java 8](https://github.com/2580shreyali-byte/CP_Journey/blob/HEAD/236/A%20-%20Boy%20or%20Girl/solution.java) |
+| 1789B | [Serval and Inversion Magic](https://codeforces.com/contest/1789/problem/B) | 800 | [Java 8](https://github.com/2580shreyali-byte/CP_Journey/blob/HEAD/1789/B%20-%20Serval%20and%20Inversion%20Magic/solution.java) |
 
 ### greedy
 
@@ -74,6 +75,7 @@
 | 791A | [Bear and Big Brother](https://codeforces.com/contest/791/problem/A) | 800 | [Java 8](https://github.com/2580shreyali-byte/CP_Journey/blob/HEAD/791/A%20-%20Bear%20and%20Big%20Brother/solution.java) |
 | 1462A | [Favorite Sequence](https://codeforces.com/contest/1462/problem/A) | 800 | [Java 8](https://github.com/2580shreyali-byte/CP_Journey/blob/HEAD/1462/A%20-%20Favorite%20Sequence/solution.java) |
 | 1760A | [Medium Number](https://codeforces.com/contest/1760/problem/A) | 800 | [Java 8](https://github.com/2580shreyali-byte/CP_Journey/blob/HEAD/1760/A%20-%20Medium%20Number/solution.java) |
+| 1789B | [Serval and Inversion Magic](https://codeforces.com/contest/1789/problem/B) | 800 | [Java 8](https://github.com/2580shreyali-byte/CP_Journey/blob/HEAD/1789/B%20-%20Serval%20and%20Inversion%20Magic/solution.java) |
 | 1791C | [Prepend and Append](https://codeforces.com/contest/1791/problem/C) | 800 | [Java 8](https://github.com/2580shreyali-byte/CP_Journey/blob/HEAD/1791/C%20-%20Prepend%20and%20Append/solution.java) |
 
 ### math
@@ -122,6 +124,7 @@
 | 734A | [Anton and Danik](https://codeforces.com/contest/734/problem/A) | 800 | [Java 8](https://github.com/2580shreyali-byte/CP_Journey/blob/HEAD/734/A%20-%20Anton%20and%20Danik/solution.java) |
 | 785A | [Anton and Polyhedrons](https://codeforces.com/contest/785/problem/A) | 800 | [Java 8](https://github.com/2580shreyali-byte/CP_Journey/blob/HEAD/785/A%20-%20Anton%20and%20Polyhedrons/solution.java) |
 | 1374C | [Move Brackets](https://codeforces.com/contest/1374/problem/C) | 1000 | [Java 8](https://github.com/2580shreyali-byte/CP_Journey/blob/HEAD/1374/C%20-%20Move%20Brackets/solution.java) |
+| 1789B | [Serval and Inversion Magic](https://codeforces.com/contest/1789/problem/B) | 800 | [Java 8](https://github.com/2580shreyali-byte/CP_Journey/blob/HEAD/1789/B%20-%20Serval%20and%20Inversion%20Magic/solution.java) |
 
 ### two pointers
 
@@ -129,6 +132,7 @@
 |---|---------|------------|----------|
 | 381A | [Sereja and Dima](https://codeforces.com/contest/381/problem/A) | 800 | [Java 8](https://github.com/2580shreyali-byte/CP_Journey/blob/HEAD/381/A%20-%20Sereja%20and%20Dima/solution.java) |
 | 1462A | [Favorite Sequence](https://codeforces.com/contest/1462/problem/A) | 800 | [Java 8](https://github.com/2580shreyali-byte/CP_Journey/blob/HEAD/1462/A%20-%20Favorite%20Sequence/solution.java) |
+| 1789B | [Serval and Inversion Magic](https://codeforces.com/contest/1789/problem/B) | 800 | [Java 8](https://github.com/2580shreyali-byte/CP_Journey/blob/HEAD/1789/B%20-%20Serval%20and%20Inversion%20Magic/solution.java) |
 | 1791C | [Prepend and Append](https://codeforces.com/contest/1791/problem/C) | 800 | [Java 8](https://github.com/2580shreyali-byte/CP_Journey/blob/HEAD/1791/C%20-%20Prepend%20and%20Append/solution.java) |
 | 1843A | [Sasha and Array Coloring](https://codeforces.com/contest/1843/problem/A) | 800 | [Java 8](https://github.com/2580shreyali-byte/CP_Journey/blob/HEAD/1843/A%20-%20Sasha%20and%20Array%20Coloring/solution.java) |
 
